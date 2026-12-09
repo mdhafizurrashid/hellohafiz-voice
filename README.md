@@ -12,8 +12,10 @@ it and change the "Who is speaking" section to their own.
 "Download ZIP"), then upload the ZIP in the Skills section of
 Claude's settings.
 
-**Claude Code:** copy the `hellohafiz-voice` folder into
-`~/.claude/skills/`.
+**Claude Code:** unzip, rename the folder to `hellohafiz-voice`, and move it into `~/.claude/skills/`.
 
 ## How to use
 Ask Claude: "Write a LinkedIn comment on this post" and paste the post.
+
+## License
+MIT. Free to use and adapt; please keep my name on it.
